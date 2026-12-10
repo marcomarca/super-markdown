@@ -1,45 +1,24 @@
-Pega todo lo que hay debajo de esta línea al final de tu petición a cualquier IA.
+Pega todo lo que hay debajo de la línea al final de tu petición, en el mismo mensaje. Ejemplo: "Hazme un plan de estudio de Kubernetes" + este texto.
 
 ---
-**Formato de entrega: Super Markdown**
 
-Responde usando este formato. Es Markdown normal, pero mi Obsidian convierte algunos bloques en gráficos. Fuera de Obsidian tiene que leerse como texto y tablas normales.
+**Genera ahora la respuesta completa a mi petición de arriba.** No confirmes, no preguntes, no expliques qué vas a hacer: empieza directamente con el título `#`. Entrégala entera dentro de un solo bloque `~~~markdown` para que pueda copiarla.
 
-- No uses código (`dataviewjs`, HTML, scripts). Para diagramas de flujo, usa `mermaid`.
-- Cuando un dato sirva para un gráfico, ponlo en un callout `> [!grafico] tipo · Título` y empieza cada línea con `> `.
-- No inventes datos: si falta uno, pon `?`.
+Formato (Super Markdown): Markdown normal, sin código ni HTML. Cuando un dato sirva para un gráfico, ponlo en un callout `> [!grafico] tipo · Título` con cada línea empezando por `> `. Si falta un dato, pon `?`. Para diagramas de flujo usa `mermaid`.
 
-Tipos disponibles:
+Tipos:
 
-1. **tarjetas**: para un resumen. Una línea por tarjeta: `Etiqueta: Valor — detalle`.
-```
-> [!grafico] tarjetas
-> - Meta: DevOps — prioridad máxima
-```
+- **tarjetas** (resumen): `> - Etiqueta: Valor — detalle`
+- **roadmap + gantt** (etapas con fechas): tabla `Etapa | Inicio | Fin | Área`, fechas `AAAA-MM-DD`
+- **torta** (porcentajes): tabla `Nombre | %`
+- **progreso** (checklist): el callout solo, y debajo, fuera de él, las casillas `- [ ]`
 
-2. **roadmap + gantt**: para etapas con fechas. Tabla `Etapa | Inicio | Fin | Área` con fechas `AAAA-MM-DD`. Puedes usar solo uno de los dos.
-```
-> [!grafico] roadmap + gantt · Ruta 2027
-> | Etapa  | Inicio     | Fin        | Área   |
-> |--------|------------|------------|--------|
-> | Docker | 2027-01-01 | 2027-01-15 | DevOps |
-```
+Ejemplo de un bloque:
 
-3. **torta**: para repartos o porcentajes. Tabla `Nombre | %`.
-```
 > [!grafico] torta · Foco
 > | Área   | %  |
 > |--------|----|
 > | DevOps | 60 |
 > | Empleo | 40 |
-```
 
-4. **progreso**: para checklists. El callout va solo y las casillas van debajo, fuera del callout.
-```
-> [!grafico] progreso · tareas hechas
-
-- [ ] Tarea uno
-- [x] Tarea dos
-```
-
-Usa los gráficos solo donde aporten. El resto, en Markdown normal.
+Repito: escribe ya la respuesta completa, empezando por `#`.
