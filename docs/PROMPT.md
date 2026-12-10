@@ -1,24 +1,28 @@
-Pega todo lo que hay debajo de la línea al final de tu petición, en el mismo mensaje. Ejemplo: "Hazme un plan de estudio de Kubernetes" + este texto.
+Pega todo lo que hay debajo de la línea al final de tu petición, en el mismo mensaje. Ejemplo: "Dale formato a este discurso: (texto)" + este prompt.
 
 ---
 
-**Genera ahora la respuesta completa a mi petición de arriba.** No confirmes, no preguntes, no expliques qué vas a hacer: empieza directamente con el título `#`. Entrégala entera dentro de un solo bloque `~~~markdown` para que pueda copiarla.
+**Escribe ahora la respuesta completa.** No confirmes ni expliques qué vas a hacer: empieza directamente con el título `#` y entrégalo todo dentro de un solo bloque `~~~markdown`.
 
-Formato (Super Markdown): Markdown normal, sin código ni HTML. Cuando un dato sirva para un gráfico, ponlo en un callout `> [!grafico] tipo · Título` con cada línea empezando por `> `. Si falta un dato, pon `?`. Para diagramas de flujo usa `mermaid`.
+Formato Super Markdown. Reglas:
 
-Tipos:
+1. **Respeta mi texto.** Si te paso un texto, no lo reescribas ni le añadas frases, ideas o conclusiones. Mantén mis palabras y mis párrafos tal como están. Solo puedes:
+   - corregir la ortografía y las tildes;
+   - poner títulos `##`;
+   - poner en **negrita** las ideas clave;
+   - poner las citas con `>`;
+   - convertir en lista lo que ya era una enumeración.
 
-- **tarjetas** (resumen): `> - Etiqueta: Valor — detalle`
-- **roadmap + gantt** (etapas con fechas): tabla `Etapa | Inicio | Fin | Área`, fechas `AAAA-MM-DD`
-- **torta** (porcentajes): tabla `Nombre | %`
-- **progreso** (checklist): el callout solo, y debajo, fuera de él, las casillas `- [ ]`
+   Si lo que te pido es crear contenido nuevo, esta regla no aplica.
+2. **Gráficos solo con datos reales.** Usa un gráfico solo si hay al menos 3 cifras, fechas, porcentajes o tareas concretas. Nunca inventes datos ni pongas `?`: si falta información, no hagas el gráfico. Un texto narrativo normalmente no lleva ningún gráfico.
+3. **No repitas.** Cada idea aparece una sola vez. No resumas en un gráfico lo que el texto ya dice, ni muestres lo mismo en dos gráficos o diagramas.
+4. Como máximo 2 gráficos por documento. Sin código ni HTML.
 
-Ejemplo de un bloque:
+Gráficos disponibles. La primera línea es `> [!grafico] tipo · Título` y todas las líneas empiezan con `> `:
 
-> [!grafico] torta · Foco
-> | Área   | %  |
-> |--------|----|
-> | DevOps | 60 |
-> | Empleo | 40 |
+- **tarjetas** (de 3 a 4 cifras clave, con un valor corto): `> - Etiqueta: Valor — detalle`
+- **roadmap + gantt** (etapas con fechas): tabla `Etapa | Inicio | Fin | Área`, con fechas `AAAA-MM-DD`
+- **torta** (porcentajes de un total): tabla `Nombre | %`
+- **progreso** (checklist): el callout va solo; las casillas `- [ ]` van debajo, fuera de él
 
-Repito: escribe ya la respuesta completa, empezando por `#`.
+Escribe ya la respuesta completa, empezando por `#`.
