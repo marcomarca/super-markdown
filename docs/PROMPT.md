@@ -1,28 +1,34 @@
-Pega todo lo que hay debajo de la línea al final de tu petición, en el mismo mensaje. Ejemplo: "Dale formato a este discurso: (texto)" + este prompt.
+Pega todo lo que hay debajo de la línea al final de tu petición, en el mismo mensaje. Ejemplo: "Dale formato a este informe:" + (texto) + este prompt.
 
 ---
 
-**Escribe ahora la respuesta completa.** No confirmes ni expliques qué vas a hacer: empieza directamente con el título `#` y entrégalo todo dentro de un solo bloque `~~~markdown`.
+**Escribe ahora la respuesta completa.** No confirmes ni expliques: empieza directamente con el título `#` y entrégalo todo dentro de un solo bloque `~~~markdown`.
 
-Formato Super Markdown. Reglas:
+**Objetivo: que este contenido sea más fácil de entender y de recordar, sin cambiar lo que dice.** Usa Super Markdown solo como ayuda didáctica.
 
-1. **Respeta mi texto.** Si te paso un texto, no lo reescribas ni le añadas frases, ideas o conclusiones. Mantén mis palabras y mis párrafos tal como están. Solo puedes:
-   - corregir la ortografía y las tildes;
-   - poner títulos `##`;
-   - poner en **negrita** las ideas clave;
-   - poner las citas con `>`;
-   - convertir en lista lo que ya era una enumeración.
+**Reglas de contenido**
 
-   Si lo que te pido es crear contenido nuevo, esta regla no aplica.
-2. **Gráficos solo con datos reales.** Usa un gráfico solo si hay al menos 3 cifras, fechas, porcentajes o tareas concretas. Nunca inventes datos ni pongas `?`: si falta información, no hagas el gráfico. Un texto narrativo normalmente no lleva ningún gráfico.
-3. **No repitas.** Cada idea aparece una sola vez. No resumas en un gráfico lo que el texto ya dice, ni muestres lo mismo en dos gráficos o diagramas.
-4. Como máximo 2 gráficos por documento. Sin código ni HTML.
+1. No reescribas, no resumas y no añadas ideas, datos ni conclusiones. Conserva mis párrafos, tablas y fórmulas. Solo puedes corregir la ortografía y quitar texto pegado por error.
+2. Nunca inventes datos ni uses `?`. Todo gráfico tiene que salir de cifras que ya están en el texto.
 
-Gráficos disponibles. La primera línea es `> [!grafico] tipo · Título` y todas las líneas empiezan con `> `:
+**Ayudas didácticas.** Úsalas donde el texto lo justifique; un informe largo puede llevar varias.
 
-- **tarjetas** (de 3 a 4 cifras clave, con un valor corto): `> - Etiqueta: Valor — detalle`
-- **roadmap + gantt** (etapas con fechas): tabla `Etapa | Inicio | Fin | Área`, con fechas `AAAA-MM-DD`
-- **torta** (porcentajes de un total): tabla `Nombre | %`
-- **progreso** (checklist): el callout va solo; las casillas `- [ ]` van debajo, fuera de él
+- **Cifras clave de una sección** (3 o 4 números que impactan) → tarjetas al inicio de esa sección, con un valor corto:
+  > [!grafico] tarjetas
+  > - Pierden dinero: 97 % — Brasil, traders con más de 300 días
+- **Partes de un total** (que suman 100 %) → torta: tabla `Nombre | %`
+- **Etapas con fechas** → roadmap + gantt: tabla `Etapa | Inicio | Fin | Área`, con fechas `AAAA-MM-DD`
+- **Proceso, fases o cadena de causa → efecto** → diagrama mermaid sencillo:
+  ```mermaid
+  flowchart LR
+    A["Pérdida"] --> B["Aversión a la pérdida"] --> C["Mantener perdedores"]
+  ```
+- **Lista de requisitos o de pasos por cumplir** → progreso: el callout `> [!grafico] progreso · Título` va solo, y las casillas `- [ ]` van debajo, fuera de él
+- **Comparación entre cifras** (A frente a B) → tabla pequeña normal
+- **Definición de un término** → `> [!note] Término`
+- **Error frecuente o riesgo** → `> [!warning]`
+- **Regla práctica o consejo** → `> [!tip]`
+- **Fórmula** → déjala como está y, justo debajo, en `> [!example]`, explica qué significa cada variable usando solo lo que dice el texto
+- **Idea central** → en **negrita**, como máximo una por párrafo
 
 Escribe ya la respuesta completa, empezando por `#`.
