@@ -289,7 +289,7 @@ module.exports = class SuperMarkdownPlugin extends Plugin {
           default: throw new Error(t.unknown(raw));
         }
       }
-      callout.addClass('sm-hidden');
+      callout.hide();
     } catch (err) {
       out.remove();
       throw err;

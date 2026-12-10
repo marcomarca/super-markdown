@@ -1,7 +1,7 @@
 {
   "id": "super-markdown",
   "name": "Super Markdown",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "1.7.0",
   "description": "Turn plain Markdown tables and lists inside callouts into cards, roadmaps, Gantt charts, pie charts and progress bars, while notes stay readable as plain text.",
   "author": "marcomarca",

@@ -21,8 +21,6 @@ body {
 .sm-c6 { --sm-color: var(--sm-color-6); }
 .sm-c7 { --sm-color: var(--sm-color-7); }
 
-.sm-hidden { display: none !important; }
-
 .sm-chart { display: flex; flex-direction: column; gap: 16px; margin: 1em 0; }
 
 .sm-panel {
